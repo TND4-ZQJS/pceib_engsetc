@@ -1,0 +1,662 @@
+[
+  {
+    "questionNumber": 1,
+    "question": "The Risk of War in All Risks Policy is",
+    "options": {
+      "A": "an insured risk",
+      "B": "an excluded risk",
+      "C": "an insurance risk for an additional premium",
+      "D": "B and C"
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 2,
+    "question": "Which of the following statements is correct regarding Private Motor Car Insurance?",
+    "options": {
+      "A": "Insurable interest is not required at all.",
+      "B": "Insurable interest is required only at the time of loss.",
+      "C": "Insurable interest is required only at the time of taxing the insurance.",
+      "D": "Insurable interest is required at the inception and throughout the duration of the insurance."
+    },
+    "answer": "D"
+  },
+  {
+    "questionNumber": 3,
+    "question": "Quick Rich Sdn Bhd insured its building and stock for RM500,000. There was a fire on 25 June 1990 damaging the back portion of its building and some of the stock. The damage was assessed as\nBuilding RM100,000\nStocks RM 50,000\nSalvage value RM 10,000\nWhat is the amount payable?",
+    "options": {
+      "A": "RM500,000",
+      "B": "RM150,000",
+      "C": "RM140,000",
+      "D": "RM160,000"
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 4,
+    "question": "Mr Lim insured his house under a fire insurance for the period 1 Jan 1987 to 1 Jan 1988. On 15 May 1987, he sold his house to John for RM100,000. When must be the assignment of Mr. Lim's fire insurance to John be made?",
+    "options": {
+      "A": "On 1 Jan 87",
+      "B": "Before 1 Jan 88",
+      "C": "On or before 15 May 87",
+      "D": "After 15 May 87"
+    },
+    "answer": "D"
+  },
+  {
+    "questionNumber": 5,
+    "question": "For good commercial practice, ______ is usually sent to the insured by the insurance company before the expiry date.",
+    "options": {
+      "A": "A cover note",
+      "B": "An insurance policy",
+      "C": "A renewal notice",
+      "D": "A proposal form"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 6,
+    "question": "Comprehensive Cover as provided by motor insurance provides cover for the following.",
+    "options": {
+      "A": "Third Party property damage",
+      "B": "Third Party plus own vehicle damage",
+      "C": "Third Party, fire, and theft plus other own vehicle damage specified in the policy",
+      "D": "Own Vehicle damage only"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 7,
+    "question": "The No Claim Discount ranges for private cars are normally set up between the following percentages.",
+    "options": {
+      "A": "15% to 50%",
+      "B": "20% to 45%",
+      "C": "25% to 55%",
+      "D": "35% to 55%"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 8,
+    "question": "Which of the following benefits are under Personal Accident Insurance?",
+    "options": {
+      "A": "Weekly benefits and Medical expenses",
+      "B": "Interest on unclaimed accident",
+      "C": "No claim bonus",
+      "D": "None of the above"
+    },
+    "answer": "A"
+  },
+  {
+    "questionNumber": 9,
+    "question": "Which of the following policies protects the aircraft operator from his legal liability to the owners or cargo carried on the aircraft?",
+    "options": {
+      "A": "All risk policy",
+      "B": "Freight Liability Policy",
+      "C": "Loss of License Policy",
+      "D": "Professional Indemnity Policy"
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 10,
+    "question": "In fire insurance, if the period of insurance is effected for less than one year, the insurer will",
+    "options": {
+      "A": "apply a pro rata premium to the insured",
+      "B": "apply a short period scale as per Fire Tariff",
+      "C": "refund half of the premium to the insured",
+      "D": "not refund any premium to the insured"
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 11,
+    "question": "Which of the following factors is significant to Workman's Compensation Insurance rating?",
+    "options": {
+      "A": "Type of organization involved",
+      "B": "Duration of the contract",
+      "C": "Occupation of the employees",
+      "D": "Facilities and remuneration provided by the employer"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 12,
+    "question": "The peril \"explosion\" in a standard fire policy is",
+    "options": {
+      "A": "covered",
+      "B": "excluded except for explosion of gas used for lighting or domestic purpose provided the building is not part of any gas works",
+      "C": "not covered at all",
+      "D": "covered except for coal"
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 13,
+    "question": "The following appear in the schedule of a policy EXCEPT",
+    "options": {
+      "A": "name of insured",
+      "B": "period of insurance",
+      "C": "location of property insured",
+      "D": "exclusion"
+    },
+    "answer": "D"
+  },
+  {
+    "questionNumber": 14,
+    "question": "The following extensions can be made to fire policy EXCEPT",
+    "options": {
+      "A": "boiler breakdown",
+      "B": "riot, strike",
+      "C": "landslide",
+      "D": "explosion"
+    },
+    "answer": "A"
+  },
+  {
+    "questionNumber": 15,
+    "question": "The following are the classification for commercial vehicles EXCEPT",
+    "options": {
+      "A": "bus",
+      "B": "special types",
+      "C": "private cars",
+      "D": "motor trade"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 16,
+    "question": "Section II of the motor policy covers the following EXCEPT",
+    "options": {
+      "A": "death or bodily injury to third parties",
+      "B": "damage to third party property",
+      "C": "reasonable cost of protection of insured's vehicle after an accident",
+      "D": "legal fees"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 17,
+    "question": "Insurers are not liable for motor accident claims caused by the following EXCEPT",
+    "options": {
+      "A": "motor vehicle is used otherwise then as stated in the limitations as to use",
+      "B": "it is driven by an L license driver",
+      "C": "outside the geographical area",
+      "D": "motor vehicle is not driven by authorized driver"
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 18,
+    "question": "Under the Inter-Company Agreement on Motor Tariff, the following are stipulated EXCEPT",
+    "options": {
+      "A": "member companies shall comply strictly with No Claim Discount",
+      "B": "an underwriting agent may be paid an additional commission of 5% above an ordinary agent of gross tariff rate",
+      "C": "no part of commission shall be rebated to the insured",
+      "D": "policy documents must be sent to the insured within 30 days of inception of risk"
+    },
+    "answer": "D"
+  },
+  {
+    "questionNumber": 19,
+    "question": "Exclusion under a standard fire policy include",
+    "options": {
+      "A": "loss by theft, during or after fire",
+      "B": "war",
+      "C": "typhoon",
+      "D": "all of the above"
+    },
+    "answer": "D"
+  },
+  {
+    "questionNumber": 20,
+    "question": "Which of the following is not covered under the consequential loss policy?",
+    "options": {
+      "A": "loss of net profit",
+      "B": "standing chargers",
+      "C": "increased cost of working due to interruption of business",
+      "D": "damage to the building"
+    },
+    "answer": "D"
+  },
+  {
+    "questionNumber": 21,
+    "question": "Which of the following is not a liability class of insurance?",
+    "options": {
+      "A": "Theft Insurance",
+      "B": "Motor Insurance",
+      "C": "Workmen's Compensation Insurance",
+      "D": "Public Liability Insurance"
+    },
+    "answer": "A"
+  },
+  {
+    "questionNumber": 22,
+    "question": "Why is the claim form necessary?",
+    "options": {
+      "A": "It is a requirement by law",
+      "B": "It is a formality",
+      "C": "To gather relevant information",
+      "D": "To provide information to the claimant"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 23,
+    "question": "In many cases, both insurer and insured may refer to an arbitration because",
+    "options": {
+      "A": "it is easier although a little bit expensive",
+      "B": "anybody can be called up as an arbitrator",
+      "C": "arbitration is less expensive and speedier than court action",
+      "D": "the court would reject awarding any compensation if an arbitration is appointed"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 24,
+    "question": "______ arises when sum insured is smaller than the value of property at the time of loss.",
+    "options": {
+      "A": "Over insurance",
+      "B": "Co-insurance",
+      "C": "Self insurance",
+      "D": "Under insurance"
+    },
+    "answer": "D"
+  },
+  {
+    "questionNumber": 25,
+    "question": "Which of the following are insurance documents?",
+    "options": {
+      "A": "Agent's monthly statements",
+      "B": "Proposal form",
+      "C": "Cover note",
+      "D": "B and C"
+    },
+    "answer": "D"
+  },
+  {
+    "questionNumber": 26,
+    "question": "Information found in a cover note includes",
+    "options": {
+      "A": "name and address of the insured",
+      "B": "period of insurance",
+      "C": "past loss experience",
+      "D": "A and B only"
+    },
+    "answer": "D"
+  },
+  {
+    "questionNumber": 27,
+    "question": "The function of a cover note is to",
+    "options": {
+      "A": "provide evidence of insurance for a temporary period of time",
+      "B": "replace the insurance policy",
+      "C": "form the basis of insurance contract",
+      "D": "all of the above"
+    },
+    "answer": "A"
+  },
+  {
+    "questionNumber": 28,
+    "question": "General Takaful Scheme is basically ______ contract that provides cover to participants against loss or damage due to a catastrophe or disaster, usually inflicted upon properties or assets.",
+    "options": {
+      "A": "long-term donation",
+      "B": "short-term donation",
+      "C": "short-term indemnity",
+      "D": "long-term indemnity"
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 29,
+    "question": "Which of the following sources of risks would not be classified with the other three?",
+    "options": {
+      "A": "fire",
+      "B": "flood",
+      "C": "obsolescence of stocks",
+      "D": "arson"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 30,
+    "question": "'Risk' can be simply defined as:",
+    "options": {
+      "A": "Uncertainty",
+      "B": "Uncertainty about losses",
+      "C": "Hazard",
+      "D": "Losses"
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 31,
+    "question": "In an insurance policy, losses are payable only when it is brought about by",
+    "options": {
+      "A": "an insured peril",
+      "B": "an excepted peril",
+      "C": "an uninsured peril",
+      "D": "a valid peril"
+    },
+    "answer": "A"
+  },
+  {
+    "questionNumber": 32,
+    "question": "The Inter-Company Agreement on General Insurance Business came into effect on",
+    "options": {
+      "A": "1st January 1988",
+      "B": "1st March 1992",
+      "C": "1st July 1987",
+      "D": "24th April 1992"
+    },
+    "answer": "D"
+  },
+  {
+    "questionNumber": 33,
+    "question": "Which of the following policies only requires insurable interest to be present at the time of a loss?",
+    "options": {
+      "A": "Fire policy",
+      "B": "Burglary policy",
+      "C": "Personal Accident policy",
+      "D": "Marine Cargo policy"
+    },
+    "answer": "D"
+  },
+  {
+    "questionNumber": 34,
+    "question": "Which of the following policies is not a policy of indemnity?",
+    "options": {
+      "A": "Fire policy",
+      "B": "Burglary policy",
+      "C": "Public Liability policy",
+      "D": "Personal Accident policy"
+    },
+    "answer": "D"
+  },
+  {
+    "questionNumber": 35,
+    "question": "Which of the following requires a reinstatement of sum insured to its original cover once an insurer has paid a partial loss?",
+    "options": {
+      "A": "Motor policy",
+      "B": "Fire policy",
+      "C": "Marine policy",
+      "D": "Public Liability policy"
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 36,
+    "question": "This policy covers loss or damage from fire, theft and any accidents not specifically excluded by the terms of the policy.",
+    "options": {
+      "A": "Burglary policy",
+      "B": "All Risk policy",
+      "C": "Fire policy",
+      "D": "Equipment policy"
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 37,
+    "question": "The principle of contribution does not apply in which of the following policies:",
+    "options": {
+      "A": "Personal Accident policy",
+      "B": "Fire policy",
+      "C": "Money policy",
+      "D": "All Risk policy"
+    },
+    "answer": "A"
+  },
+  {
+    "questionNumber": 38,
+    "question": "The principle of subrogation allows an insurer:",
+    "options": {
+      "A": "to pay only the rateable proportion of a loss in the event of more than one policy covering the loss of a subject matter insured.",
+      "B": "to be paid the rateable proportion of a loss by another insurer who has also provided the same coverage, after the insurer has settled a claim in full.",
+      "C": "to avail itself of the rights of an insured after having indemnified the insured",
+      "D": "to avail itself of the rights of an insured to recovery from a third party, after having indemnified the insured."
+    },
+    "answer": "D"
+  },
+  {
+    "questionNumber": 39,
+    "question": "What are the conditions that must be present for a risk to be insurable?\nI. Loss must be fortuitous.\nII. There must be interest in the subject matter.\nIII. It must not be against public policy.\nIV. The loss must be measurable.\nSelect one of the combinations below:",
+    "options": {
+      "A": "I and IV only",
+      "B": "I, II and IV only",
+      "C": "I, III and IV only",
+      "D": "All of the above"
+    },
+    "answer": "D"
+  },
+  {
+    "questionNumber": 40,
+    "question": "Who is responsible or the supervision of insurance companies to ensure compliance with the Insurance Act?",
+    "options": {
+      "A": "Director General of Insurance",
+      "B": "Chairman of PIAM",
+      "C": "Technical committee of MNRB",
+      "D": "Accountant General"
+    },
+    "answer": "A"
+  },
+  {
+    "questionNumber": 41,
+    "question": "An insurer can cancel a motor insurance policy by sending ______ days notice by registered letter to the insured at his last known address",
+    "options": {
+      "A": "7",
+      "B": "14",
+      "C": "21",
+      "D": "3"
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 42,
+    "question": "A standard fire policy does not cover",
+    "options": {
+      "A": "fire damage caused by negligence of insured",
+      "B": "fire damage caused by negligence of insured's employees",
+      "C": "fire damage caused by bush fires",
+      "D": "fire damage caused by explosion of domestic boilers"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 43,
+    "question": "Which of the items below will not be in an agent's marketing plan?",
+    "options": {
+      "A": "Goals",
+      "B": "Strategies",
+      "C": "Reviews",
+      "D": "Survey of insured's premises"
+    },
+    "answer": "D"
+  },
+  {
+    "questionNumber": 44,
+    "question": "Policy endorsements are prepared to record in the policy the following situations EXCEPT:",
+    "options": {
+      "A": "the occurrence of a partial damage",
+      "B": "the change of values at risk",
+      "C": "the change of occupation",
+      "D": "the change of address"
+    },
+    "answer": "A"
+  },
+  {
+    "questionNumber": 45,
+    "question": "Losses suffered by an employer or as a result of acts of dishonesty by employees may be covered by:",
+    "options": {
+      "A": "a money policy",
+      "B": "a fidelity guarantee policy",
+      "C": "a financial bond",
+      "D": "a burglary policy"
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 46,
+    "question": "Which of the following documents needs to be stamped?",
+    "options": {
+      "A": "cover note",
+      "B": "proposal form",
+      "C": "certificate of insurance",
+      "D": "policy document"
+    },
+    "answer": "D"
+  },
+  {
+    "questionNumber": 47,
+    "question": "Which of the following statements are true.\nType of insurance | Minimum premium\nI. Motorcycle | 15.00\nII. Workmen Compensation Insurance | 35.00\nIII. Fire Insurance | 50.00\nIV. Motor Insurance | 50.00",
+    "options": {
+      "A": "I and II only",
+      "B": "II and III only",
+      "C": "I, II and III only",
+      "D": "II, III and IV only"
+    },
+    "answer": "D"
+  },
+  {
+    "questionNumber": 48,
+    "question": "Which of the following statements are correct regarding 'rating'?\nI. The rates charged can be broadly categorized as individual rates, class rates, standard rates and merit rates.\nII. Individual rate is the rate to be charged on each risk separately without referring to an established formula or manual\nIII. When there is a small number of risks to be insured under a class of insurance, it is possible to classify the risks by certain characteristics into various classes.\nIV. A merit rating plan is a combination of class rating and individual rating.",
+    "options": {
+      "A": "I and III only",
+      "B": "II and IV only",
+      "C": "I, II and III only",
+      "D": "All of the above"
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 49,
+    "question": "If there is a surplus to the fund after deducting all operational costs, the surplus",
+    "options": {
+      "A": "shall be retained by takaful company",
+      "B": "shall be shared between the shareholders and the takaful company",
+      "C": "shall be shared between the participants and the takaful company in accordance with the principle of mudharabah",
+      "D": "shall be distributed to shareholders only"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 50,
+    "question": "When under-insurance exists and the policy is subject to average. Based on the information below:-\nSum Insured - RM50,000\nValue of property - RM80,000\nAmount of loss - RM5,000\nNCB - RM25%\nWhat is the amount payable by insurer?",
+    "options": {
+      "A": "5000.00",
+      "B": "3125.00",
+      "C": "781.25",
+      "D": "2343.75"
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 51,
+    "question": "Insurer will repudiate liability based on several ground. There are :-\nI. There was no loss or damage as reported\nII. The claim form is not fully completed\nIII. The loss or damage for which a claim has been made was not caused by a peril or was excluded by the policy\nIV. The policy has been rendered void as a result of a breach in condition (implied or express) or warranty",
+    "options": {
+      "A": "I and III only",
+      "B": "II, III and IV only",
+      "C": "I, III and IV only",
+      "D": "All of the above"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 52,
+    "question": "Which of the following statements are correct regarding Marine Insurance?\nI. Type of policy - Marine Hull, Marine Cargo, Marine Freight and Marine Building Risk\nII. Claim forms are used in marine insurance except in respect of inland transit claims\nIII. Proposal form are not used in Marine Cargo Insurance and for large risks\nIV. Pirate, thieves, deliberate damage or destruction perils are not covered under institute cargo clause B and C only",
+    "options": {
+      "A": "I and III only",
+      "B": "I, II and III only",
+      "C": "I, III and IV only",
+      "D": "All of the above"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 53,
+    "question": "What is Fidelity guarantee insurance?",
+    "options": {
+      "A": "It is used predominantly in relation to building or engineering projects where the contractor is often required by the employer to furnish a performance bond to guarantee his performance of the contract.",
+      "B": "This policy incorporates an inspection service and provides cover against loss of money resulting from dishonest acts of his customers.",
+      "C": "This policy covers the employer against loss of money or stocks resulting from dishonest or fraudulent acts of any of his employees.",
+      "D": "This policy covers public liability arising out of professional negligence."
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 54,
+    "question": "'Act only cover' is a form of cover that provides the minimum form of indemnity required by the Road Transport Act 1987. The cover required is in respect of :-\nI. Loss or damage to the insured vehicle\nII. Legal liability for death or bodily injury to any third party person\nIII. Expenses incurred for hospital treatment for injured persons subject to a maximum of RM40 for outpatient and RM400 for impatient treatment\nIV. Personal accident insurance to insured",
+    "options": {
+      "A": "I and II only",
+      "B": "II and III only",
+      "C": "I, II and III only",
+      "D": "II, III and IV only"
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 55,
+    "question": "Which of the following statements are correct regarding Motor Insurance.\nMotor Insurance Cover | Legal Liability\nI. Act only | For death/bodily injury to third party\nII. Third party | Act only + third party property\nIII. Third party, Fire and Theft | Third party cover + loss/damage to third party vehicle by fire and theft\nIV. Comprehensive | Third party, fire and theft cover + accidental damages + medical expenses",
+    "options": {
+      "A": "I and II only",
+      "B": "II and IV only",
+      "C": "I, II and IV only",
+      "D": "II, III and IV only"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 56,
+    "question": "Which of the following formula is correct when average clause applies? Amount payable =",
+    "options": {
+      "A": "Value of property X Amount of Loss / Sum Insured",
+      "B": "Value of property X NCB X Amount of Loss / Sum Insured",
+      "C": "Sum Insured X Amount of Loss / Value of property",
+      "D": "Sum Insured X NCB X Amount of Loss / Value of property"
+    },
+    "answer": "A"
+  },
+  {
+    "questionNumber": 57,
+    "question": "When a property is underinsured, the premium paid by the insured is based on the sum insured instead of its full value. This means",
+    "options": {
+      "A": "the insurer will make a profit.",
+      "B": "the insured will be making a contribution to the general fund which is less than the risk transferred to the insurer.",
+      "C": "the average clause will not be applied.",
+      "D": "insurer will pay sum insured upon total loss on insured vehicle."
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 58,
+    "question": "Generally arbitration is preferred to litigation because the former is",
+    "options": {
+      "A": "speedier",
+      "B": "less costly",
+      "C": "negotiable",
+      "D": "A and B"
+    },
+    "answer": "D"
+  },
+  {
+    "questionNumber": 59,
+    "question": "When making a preliminary check on a claim, the claim official may, among others, check the following:-\nI. Is the policy inforce?\nII. Has premium been paid?\nIII. Is the loss caused by an insured peril?\nIV. Has claim form been submitted.",
+    "options": {
+      "A": "I and II only",
+      "B": "I, II and III only",
+      "C": "II, III and IV only",
+      "D": "All of the above"
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 60,
+    "question": "Which of the following statements are implied conditions in policy form?\nI. Duty of utmost good faith\nII. Subrogation\nIII. Existence of insurable interest\nIV. Existence of subject matter of insurance",
+    "options": {
+      "A": "I and III only",
+      "B": "II and IV only",
+      "C": "I, III and IV only",
+      "D": "II, III and IV only"
+    },
+    "answer": "C"
+  }
+]
